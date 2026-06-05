@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📝</text></svg>">
+    <title>Todo/List</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="todo-app">
+      <!-- HEADER -->
+      <div class="app-header">
+        <div class="header-row">
+          <div class="logo-area">
+            <div class="logo-icon">
+              <i class="fa-regular fa-circle-check"></i>
+            </div>
+            <span class="logo-text">Zenith</span>
+          </div>
+
+          <div class="signature">
+            <i class="fa-solid fa-laptop-code"></i>
+            <span>codebybasil</span>
+            <div class="tag-code">&lt;/&gt;</div>
+          </div>
+        </div>
+        <div class="subhead">
+          <i class="fa-regular fa-sparkles"></i>
+          <span>Organize Today · Achieve Tomorrow</span>
+        </div>
+      </div>
+
+      <!-- INPUT FIELD -->
+      <div class="input-section">
+        <form id="taskForm">
+          <div class="input-wrapper">
+            <input
+              type="text"
+              id="taskInput"
+              placeholder="Write a new task ..."
+              autocomplete="off"
+            />
+            <button type="submit">Add Task</button>
+          </div>
+          <span class="error-msg" id="errorMsg"
+            ><i class="fa-solid fa-ban"></i> Please enter a task</span
+          >
+        </form>
+      </div>
+
+      <!-- TODO LIST SECTION -->
+      <div class="tasks-container">
+        <div class="tasks-header">
+          <h3><i class="fa-solid fa-list-check"></i> Your tasks</h3>
+          <button class="delete-all-btn" id="deleteAllBtn">
+            <i class="fa-regular fa-trash-can"></i> Delete all
+          </button>
+        </div>
+        <div class="empty-placeholder" id="emptyMsg">
+          <i class="fa-regular fa-calendar-check"></i> Your tasks will appear
+          here
+        </div>
+        <ul class="todo-list" id="todoList"></ul>
+      </div>
+
+      <!-- FOOTER -->
+      <div class="app-footer">
+        <div class="copyright">
+          <i class="fa-brands fa-golang" style="font-size: 20px; color: #f59e0b;"></i>
+          <span>Focus Era · One Task at a Time</span>
+        </div>
+        <div class="signature">
+          <i class="fa-solid fa-laptop-code"></i>
+          <span>codebybasil</span>
+          <div class="tag-code">&lt;/&gt;</div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
